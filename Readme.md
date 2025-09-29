@@ -44,8 +44,7 @@ I built this project on my phone using **Pydroid 3**, practicing step by step ov
 
 ---
 
-## Screenshots / Demo
-*(Add phone screenshots or a short screen recording here)*
+
 
 ---
 
